@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NaraNova - Jabón Natural</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      color: #3a3a3a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+    h1 {
+      color: #e65c00;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-shadow: 1px 1px 3px rgba(230, 92, 0, 0.4);
+    }
+    .container {
+      max-width: 900px;
+      background: #fffefb;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(230, 92, 0, 0.25);
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .container img {
+      border-radius: 15px;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      box-shadow: 0 6px 15px rgba(230, 92, 0, 0.2);
+    }
+    ul {
+      list-style-type: none;
+      font-size: 1.1rem;
+    }
+    li {
+      background: #fff7e6;
+      margin-bottom: 1rem;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      box-shadow: 0 4px 10px rgba(230, 92, 0, 0.15);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: default;
+    }
+    li:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(230, 92, 0, 0.35);
+    }
+    .ingredient-name {
+      font-weight: 700;
+      color: #e65c00;
+      margin-bottom: 0.3rem;
+      font-size: 1.2rem;
+    }
+    p.benefit {
+      color: #5a5a5a;
+      line-height: 1.35;
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #a15600;
+      letter-spacing: 0.05em;
+    }
+    /* Responsive */
+    @media (max-width: 720px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      body {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Jabón Natural NaraNova</h1>
+  <div class="container">
+    <ul>
+      <li>
+        <div class="ingredient-name">Aceite esencial de naranja</div>
+        <p class="benefit">Revitaliza la piel, tiene propiedades antibacterianas y un aroma fresco que induce calma y alegría.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Glicerina</div>
+        <p class="benefit">Humectante natural que mantiene la piel hidratada y suave, ayudando a conservar la humedad.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Avena</div>
+        <p class="benefit">Calma la irritación, exfolia suavemente y mejora la textura de la piel gracias a sus propiedades antiinflamatorias.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Ralladura de naranja</div>
+        <p class="benefit">Fuente natural de antioxidantes que revitalizan la piel, estimulando la renovación celular.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Agua destilada</div>
+        <p class="benefit">Purifica y limpia la piel sin irritarla, base pura y neutra para la formulación del jabón.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Fragancia natural</div>
+        <p class="benefit">Aporta un aroma delicado y auténtico, mejorando la experiencia sensorial al usar el jabón.</p>
+      </li>
+      <li>
+        <div class="ingredient-name">Colorante vegetal</div>
+        <p class="benefit">Da un atractivo color natural sin usar químicos, seguro para todo tipo de piel.</p>
+      </li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Naranjas frescas y avena" />
+  </div>
+  <footer>© 2025 NaraNova - Jabón Natural y Artesanal</footer>
+</body>
+</html>
